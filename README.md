@@ -1,1 +1,3 @@
-# bd-gambling-blocklist
+# BD Gambling Blocklist
+
+Placeholder.
